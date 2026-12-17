@@ -1,50 +1,122 @@
 {
   "brand": "My Loaf",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=my-loaf",
+  "category": "Sourdough bakery",
+  "tagline": "Bread for the week",
+  "intro": "From multigrain toast in the morning to burger buns at dinner, find a loaf for your table.",
+  "about": "My Loaf bakes sourdough: multigrain loaves, ciabatta, bagels, burger buns and croutons, plus organic flour. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/white-multigrain-bread-pcs-the-loaf.jpeg",
+  "story": "/images/croutton-pcs-the-loaf.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Sourdough White Multigrain (Pcs) \u2013 My Loaf",
-      "url": "https://madebynaturelb.com/shop/white-multigrain-bread-pcs-the-loaf/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/05/Sourdough-Multigrain-Pcs-The-Loaf-1.jpeg",
-      "price": "7.00",
-      "file": "white-multigrain-bread-pcs-the-loaf.jpeg"
+      "id": "sourdough-white-multigrain-pcs",
+      "name": "Sourdough White Multigrain (Pcs)",
+      "collection": "Sourdough bread",
+      "audience": "Discover",
+      "family": "",
+      "description": "Sourdough White Multigrain (Pcs), from My Loaf. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/white-multigrain-bread-pcs-the-loaf.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/white-multigrain-bread-pcs-the-loaf/"
     },
     {
-      "title": "Sourdough Croutons (Bag) \u2013 My Loaf",
-      "url": "https://madebynaturelb.com/shop/croutton-pcs-the-loaf/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/05/Sourdough-Croutons-Bag-The-Loaf.jpeg",
-      "price": "4.50",
-      "file": "croutton-pcs-the-loaf.jpeg"
+      "id": "sourdough-croutons-bag",
+      "name": "Sourdough Croutons (Bag)",
+      "collection": "Snacks",
+      "audience": "Discover",
+      "family": "",
+      "description": "Sourdough Croutons (Bag), from My Loaf. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/croutton-pcs-the-loaf.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/croutton-pcs-the-loaf/"
     },
     {
-      "title": "Sourdough Burger Buns (Bag) \u2013 My Loaf",
-      "url": "https://madebynaturelb.com/shop/burger-buns-4pcs-pcs-the-loaf/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/05/Sourdough-Burger-Buns-Bag-The-Loaf.jpeg",
-      "price": "7.50",
-      "file": "burger-buns-4pcs-pcs-the-loaf.jpeg"
+      "id": "sourdough-burger-buns-bag",
+      "name": "Sourdough Burger Buns (Bag)",
+      "collection": "Sourdough bread",
+      "audience": "Discover",
+      "family": "",
+      "description": "Sourdough Burger Buns (Bag), from My Loaf. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/burger-buns-4pcs-pcs-the-loaf.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/burger-buns-4pcs-pcs-the-loaf/"
     },
     {
-      "title": "Sourdough Cibatta (Pcs) \u2013 My Loaf",
-      "url": "https://madebynaturelb.com/shop/ciabatta-pcs-the-loaf/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/05/Sourdough-Cibatta-Pcs-The-Loaf.jpeg",
-      "price": "3.00",
-      "file": "ciabatta-pcs-the-loaf.jpeg"
+      "id": "sourdough-cibatta-pcs",
+      "name": "Sourdough Cibatta (Pcs)",
+      "collection": "Sourdough bread",
+      "audience": "Discover",
+      "family": "",
+      "description": "Sourdough Cibatta (Pcs), from My Loaf. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 3.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/ciabatta-pcs-the-loaf.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/ciabatta-pcs-the-loaf/"
     },
     {
-      "title": "Sourdough Bagel (Bag) \u2013 My Loaf",
-      "url": "https://madebynaturelb.com/shop/bagel-2pcs-pcs-the-loaf/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/05/Sourdough-Bagel-Bag-The-Loaf.jpeg",
-      "price": "8.50",
-      "file": "bagel-2pcs-pcs-the-loaf.jpeg"
+      "id": "sourdough-bagel-bag",
+      "name": "Sourdough Bagel (Bag)",
+      "collection": "Sourdough bread",
+      "audience": "Discover",
+      "family": "",
+      "description": "Sourdough Bagel (Bag), from My Loaf. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 8.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/bagel-2pcs-pcs-the-loaf.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/bagel-2pcs-pcs-the-loaf/"
     },
     {
-      "title": "Organic Salamoni Flour (Bag) \u2013 My Loaf",
-      "url": "https://madebynaturelb.com/shop/salamoni-flour-pcs-the-loaf/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2026/05/Flour-Sourdough-Salamoni-Bag-The-Loaf.jpeg",
-      "price": "7.00",
-      "file": "salamoni-flour-pcs-the-loaf.jpeg"
+      "id": "organic-salamoni-flour-bag",
+      "name": "Organic Salamoni Flour (Bag)",
+      "collection": "Flour",
+      "audience": "Discover",
+      "family": "",
+      "description": "Organic Salamoni Flour (Bag), from My Loaf. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/salamoni-flour-pcs-the-loaf.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/salamoni-flour-pcs-the-loaf/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=my-loaf"
+  "services": [],
+  "branches": []
 }

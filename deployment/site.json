@@ -2,6 +2,6 @@
   "name": "My Loaf",
   "slug": "my-loaf",
   "iisName": "ArtisanMyLoaf",
-  "domain": "my-loaf.example.com",
+  "domain": "my-loaf.duckdns.org",
   "previewPort": 6051
 }
