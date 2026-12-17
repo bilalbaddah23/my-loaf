@@ -1,0 +1,7 @@
+{
+  "name": "My Loaf",
+  "slug": "my-loaf",
+  "iisName": "ArtisanMyLoaf",
+  "domain": "my-loaf.example.com",
+  "previewPort": 6051
+}
